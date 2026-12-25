@@ -18,4 +18,4 @@ An AI-powered Fun Fact Generator built using Python, Streamlit and Google's Gemi
 - Google Gen AI SDK
 - Python-dotenv
 
-**Made with 💜 using Python and Streamlit.**
+**Made with 💜 using Python and Streamlit - Aarya Dhungana.**
